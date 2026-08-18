@@ -1,0 +1,8 @@
+{
+  "name": "NEONCORE",
+  "description": "NEONCORE Contemporary Apparel House & Atelier featuring Modern Business Casual, Technical Outerwear, and the exclusive Sakura Capsule Main Event Drop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

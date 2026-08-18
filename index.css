@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #050505;
+  --color-surface-dim: #050505;
+  --color-surface-bright: #1f1f1f;
+  --color-surface-container-lowest: #000000;
+  --color-surface-container-low: #0a0a0a;
+  --color-surface-container: #121212;
+  --color-surface-container-high: #1a1a1a;
+  --color-surface-container-highest: #262626;
+  --color-on-surface: #ffffff;
+  --color-on-surface-variant: rgba(255, 255, 255, 0.6);
+  --color-inverse-surface: #ffffff;
+  --color-inverse-on-surface: #050505;
+  --color-outline: rgba(255, 255, 255, 0.2);
+  --color-outline-variant: rgba(255, 255, 255, 0.1);
+  --color-surface-tint: #00F3FF;
+  --color-primary: #00F3FF;
+  --color-on-primary: #000000;
+  --color-primary-container: #00F3FF;
+  --color-on-primary-container: #000000;
+  --color-secondary: #FF00FF;
+  --color-on-secondary: #000000;
+  --color-secondary-container: #FF00FF;
+  --color-on-secondary-container: #000000;
+  --color-tertiary: #00F3FF;
+  --color-on-tertiary: #000000;
+  --color-tertiary-container: #00F3FF;
+  --color-on-tertiary-container: #000000;
+  --color-error: #ff4a4a;
+  --color-background: #050505;
+  --color-on-background: #ffffff;
+  --color-surface-variant: #1a1a1a;
+
+  --font-headline-md: "Syne", "Helvetica Neue", Arial, sans-serif;
+  --font-headline-lg: "Syne", "Helvetica Neue", Arial, sans-serif;
+  --font-display-lg: "Syne", "Helvetica Neue", Arial, sans-serif;
+  --font-display-lg-mobile: "Syne", "Helvetica Neue", Arial, sans-serif;
+  --font-body-md: "Geist", "Helvetica Neue", Arial, sans-serif;
+  --font-body-lg: "Geist", "Helvetica Neue", Arial, sans-serif;
+  --font-label-bold: "Geist", "Helvetica Neue", Arial, sans-serif;
+  --font-code: "Geist", monospace;
+
+  --spacing-container-max: 1440px;
+  --spacing-gutter: 24px;
+  --spacing-margin-desktop: 64px;
+  --spacing-margin-mobile: 16px;
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: #050505;
+  color: #ffffff;
+  font-family: 'Geist', 'Helvetica Neue', Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Bold Typography Theme Specific Classes */
+.sakura-fade-text {
+  background: linear-gradient(135deg, #FFF5F9 0%, #FFB7D5 35%, #FF7EB3 70%, #FF2E88 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 12px rgba(255, 126, 179, 0.45));
+  transition: all 0.3s ease;
+}
+
+.sakura-fade-text:hover {
+  filter: drop-shadow(0 0 20px rgba(255, 126, 179, 0.75)) drop-shadow(0 0 4px rgba(255, 255, 255, 0.8));
+}
+
+.text-stroke-white {
+  -webkit-text-stroke: 2px #FFFFFF;
+  color: transparent;
+}
+
+.text-stroke-white-thin {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.8);
+  color: transparent;
+}
+
+.text-stroke-cyan {
+  -webkit-text-stroke: 2px #00F3FF;
+  color: transparent;
+}
+
+.text-stroke-magenta {
+  -webkit-text-stroke: 2px #FF00FF;
+  color: transparent;
+}
+
+.neon-glow-primary {
+  box-shadow: 0 0 20px rgba(0, 243, 255, 0.3);
+}
+
+.neon-glow-primary:hover {
+  box-shadow: 0 0 35px rgba(0, 243, 255, 0.6);
+}
+
+.neon-glow-secondary {
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.3);
+}
+
+.neon-glow-secondary:hover {
+  box-shadow: 0 0 35px rgba(255, 0, 255, 0.6);
+}
+
+.neon-glow-tertiary {
+  box-shadow: 0 0 20px rgba(0, 243, 255, 0.25);
+}
+
+.neon-glow-tertiary:hover {
+  box-shadow: 0 0 30px rgba(0, 243, 255, 0.5);
+}
+
+.neon-glow-tertiary-active {
+  box-shadow: 0 0 25px rgba(0, 243, 255, 0.5);
+  border-color: #00F3FF;
+}
+
+.text-glow-primary {
+  text-shadow: 0 0 15px rgba(0, 243, 255, 0.6);
+}
+
+.glow-text-primary {
+  text-shadow: 0 0 15px rgba(0, 243, 255, 0.6);
+}
+
+.text-glow-magenta {
+  text-shadow: 0 0 15px rgba(255, 0, 255, 0.6);
+}
+
+.glass-panel {
+  background: rgba(5, 5, 5, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 20px rgba(0, 243, 255, 0.3);
+  border-color: #00F3FF;
+}
+
+.brutalist-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.brutalist-input:focus {
+  outline: none;
+  border-bottom-color: #00F3FF;
+  box-shadow: 0 4px 12px -2px rgba(0, 243, 255, 0.4);
+}
+
+.checkbox-neon {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background-color: transparent;
+  display: grid;
+  place-content: center;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.checkbox-neon::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background-color: #00F3FF;
+  transform: scale(0);
+  transition: 0.12s transform ease-in-out;
+  box-shadow: 0 0 8px #00F3FF;
+}
+
+.checkbox-neon:checked {
+  border-color: #00F3FF;
+}
+
+.checkbox-neon:checked::before {
+  transform: scale(1);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
